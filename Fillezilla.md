@@ -1,4 +1,4 @@
-#FilleZilla
+# FilleZilla
 
 FileZilla es el nombre de un programa, de un software de vital importancia para las compañías que necesitan alojar y compartir archivos en Internet. Se trata de una herramienta pensada para aprovechar los protocolos FTP, lo que permite la descarga y el envío de archivos a gran velocidad a través de un servidor dedicado o compartido.
 
